@@ -1,0 +1,8 @@
+{
+  "name": "TheCookieClub",
+  "description": "A digital coffee loyalty card app allowing guests to collect stamps via scanning and redeem rewards.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
